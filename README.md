@@ -6,15 +6,15 @@ ElectroBright is a configurable lighting-control app for supported RGB, RGBW, RG
 
 ## Download
 
-[**Download ElectroBright 2.1.0 (Build 201) for Android**](https://github.com/rohitjosan47/ElectroBright-Downloads/releases/download/v2.1.0/ElectroBright-2.1.0%2B201-release.apk)
+<p align="left">
+  <a href="https://github.com/rohitjosan47/ElectroBright-Downloads/releases/download/v2.1.0/ElectroBright-2.1.0%2B201-release.apk">
+    <img src="assets/android-download.svg" alt="Get ElectroBright for Android — version 2.1.0, APK 62 MB. Download now." width="480">
+  </a>
+</p>
 
-- App version: **2.1.0**
-- Build: **201**
-- Firmware version: **3.10.1**
-- Package: Android APK
-- Release channel: **Testing pre-release**
+**ElectroBright 2.1.0+201** · Firmware **3.10.1** · Testing pre-release
 
-[View release notes, checksum and all release assets](https://github.com/rohitjosan47/ElectroBright-Downloads/releases/tag/v2.1.0)
+[Release notes, SHA-256 checksum and all release assets](https://github.com/rohitjosan47/ElectroBright-Downloads/releases/tag/v2.1.0)
 
 ## Highlights
 
