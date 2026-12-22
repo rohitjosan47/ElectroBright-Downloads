@@ -18,20 +18,20 @@
       <feGaussianBlur stdDeviation="7"/>
     </filter>
   </defs>
-  <rect x="14" y="18" width="612" height="116" rx="31" fill="#000000" opacity=".35" filter="url(#shadow)"/>
-  <rect x="4" y="4" width="632" height="132" rx="22" fill="url(#panel)" stroke="#42616A" stroke-opacity=".75"/>
+  <path d="M45 18 H595 C613 18 626 31 626 49 V103 C626 121 613 134 595 134 H45 C27 134 14 121 14 103 V49 C14 31 27 18 45 18 Z" fill="#000000" opacity=".35" filter="url(#shadow)"/>
+  <path d="M43 4 H597 C620 4 636 20 636 43 V97 C636 120 620 136 597 136 H43 C20 136 4 120 4 97 V43 C4 20 20 4 43 4 Z" fill="url(#panel)" stroke="#42616A" stroke-opacity=".75"/>
   <path d="M26 5h588" stroke="url(#edge)" stroke-width="3" stroke-linecap="round"/>
-  <rect x="22" y="22" width="102" height="96" rx="25" fill="#203C3F"/>
+  <path d="M49 22 H97 C114 22 124 32 124 49 V91 C124 108 114 118 97 118 H49 C32 118 22 108 22 91 V49 C22 32 32 22 49 22 Z" fill="#203C3F"/>
   <circle cx="73" cy="70" r="34" fill="#B8F36B" opacity=".12"/>
   <g transform="translate(73 70) scale(.84) translate(-73 -70)">
     <path d="M73 43v38m-16-16 16 16 16-16" fill="none" stroke="#C7F78B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
     <path d="M51 91h44" stroke="#C7F78B" stroke-width="5" stroke-linecap="round"/>
   </g>
   <text x="146" y="64" fill="#F4FAF7" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="700" letter-spacing=".2">GET ELECTROBRIGHT</text>
-  <rect x="146" y="82" width="128" height="25" rx="16" fill="#263F43" stroke="#54716B" stroke-opacity=".8"/>
+  <path d="M158 82 H262 C270 82 274 86 274 94.5 C274 103 270 107 262 107 H158 C150 107 146 103 146 94.5 C146 86 150 82 158 82 Z" fill="#263F43" stroke="#54716B" stroke-opacity=".8"/>
   <circle cx="163" cy="94.5" r="4" fill="#B8F36B"/>
   <text x="176" y="99" fill="#DDECE5" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" letter-spacing=".5">APK · 62 MB</text>
-  <rect x="438" y="34" width="176" height="80" rx="23" fill="url(#cta)"/>
+  <path d="M460 34 H592 C607 34 614 41 614 56 V92 C614 107 607 114 592 114 H460 C445 114 438 107 438 92 V56 C438 41 445 34 460 34 Z" fill="url(#cta)"/>
   <path d="M461 74h22m-9-9 9 9-9 9" fill="none" stroke="#14251D" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
   <text x="496" y="69" fill="#14251D" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="800" letter-spacing=".7">DOWNLOAD</text>
   <text x="496" y="88" fill="#23432A" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700" letter-spacing=".8">FOR ANDROID</text>
